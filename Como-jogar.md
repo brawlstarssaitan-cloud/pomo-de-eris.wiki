@@ -22,6 +22,6 @@ No menu inicial ou na pausa (ESC):
 
 - **Música** e **efeitos sonoros**: volume.
 - **Sensibilidade do mouse**: velocidade da câmera.
-- **Mostrar dicas**: liga ou desliga a explicação da Mab antes de cada minigame.
+- **Mostrar dicas**: liga ou desliga a explicação do Mab antes de cada minigame.
 
 As opções ficam salvas mesmo fechando o jogo.

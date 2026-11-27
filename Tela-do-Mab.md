@@ -1,6 +1,6 @@
-# Tela da Mab (antes de cada minigame)
+# Tela do Mab (antes de cada minigame)
 
-Antes de todo minigame, a Mab explica três coisas: **como jogar**, **para que serve** o procedimento e **como fazer com segurança**. É aqui que o jogo ensina.
+Antes de todo minigame, o Mab explica três coisas: **como jogar**, **para que serve** o procedimento e **como fazer com segurança**. É aqui que o jogo ensina.
 
 ## Como o minigame espera o jogador ler a explicação?
 
@@ -31,4 +31,4 @@ public void Comecar()   // botão COMEÇAR
 
 Um script desligado não roda o `Start` nem o `Update`: o cronômetro não anda enquanto o jogador lê. Ao lado, um print do minigame com um "dedo" que anda entre pontos mostra onde clicar.
 
-**Por que assim e não `Time.timeScale = 0`:** pausar o tempo também pararia o texto e o dedo, que usam o tempo. Desligando só o script do minigame, a tela da Mab continua animando. O mesmo script serve para os 6 minigames; só mudam o texto e os pontos do dedo no Inspector.
+**Por que assim e não `Time.timeScale = 0`:** pausar o tempo também pararia o texto e o dedo, que usam o tempo. Desligando só o script do minigame, a tela do Mab continua animando. O mesmo script serve para os 6 minigames; só mudam o texto e os pontos do dedo no Inspector.

@@ -1,18 +1,18 @@
 # Pomo de Éris — Wiki
 
-**Pomo de Éris** é um jogo educativo em Unity: o jogador atende a cliente **Lana** numa clínica estética e faz 6 procedimentos. Cada procedimento é um minigame, e antes de cada um a instrutora **Mab** explica como ele é feito, para que serve e os cuidados de segurança.
+**Pomo de Éris** é um jogo educativo em Unity: o jogador atende a cliente **Lana** numa clínica estética e faz 6 procedimentos. Cada procedimento é um minigame, e antes de cada um o instrutor **Mab** explica como ele é feito, para que serve e os cuidados de segurança.
 
 ![Clínica](https://github.com/brawlstarssaitan-cloud/pomo-de-eris/raw/main/Prints/Hidro%201.png)
 
 ## Por que gamificação
 
-O jogador aprende o procedimento lendo a explicação da Mab e logo depois pratica. A lista de tarefas, a barra de aprovação e a regra de fazer cada procedimento uma vez só dão objetivo e consequência, como num atendimento de verdade.
+O jogador aprende o procedimento lendo a explicação do Mab e logo depois pratica. A lista de tarefas, a barra de aprovação e a regra de fazer cada procedimento uma vez só dão objetivo e consequência, como num atendimento de verdade.
 
 ## O caminho do jogador
 
 1. **Menu** → tela de boas-vindas apresentando a Lana.
 2. **Clínica**: o jogador anda livre e escolhe a ordem dos procedimentos.
-3. Chegando perto de um móvel que brilha, aperta **E** → **tela da Mab** → **minigame**.
+3. Chegando perto de um móvel que brilha, aperta **E** → **tela do Mab** → **minigame**.
 4. Volta para a clínica: o procedimento aparece riscado, a barra de aprovação muda e a Lana comenta o resultado.
 5. Feitos os 6, aparece a **tela final** com a reação da Lana.
 
@@ -25,7 +25,7 @@ O jogador aprende o procedimento lendo a explicação da Mab e logo depois prati
 | [[Peças comuns]] | progresso entre cenas, opções, sons, música |
 | [[Menu e pausa]] | menu, boas-vindas, opções, pausa |
 | [[Clínica]] | andar, câmera, robô, entrar nos minigames, lista, barra, Lana |
-| [[Tela da Mab]] | a explicação antes de cada minigame |
+| [[Tela do Mab]] | a explicação antes de cada minigame |
 | [[Massagem]] · [[Manicure]] · [[Depilação]] · [[Bronzeamento]] · [[Relaxamento Hidro]] · [[Micropigmentação]] | cada minigame: como se joga, o código e o porquê |
 | [[Tela final e pontuação]] | como o jogo termina |
 

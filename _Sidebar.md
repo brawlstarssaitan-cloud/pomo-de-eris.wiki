@@ -5,7 +5,7 @@
 - [[Peças comuns]]
 - [[Menu e pausa]]
 - [[Clínica]]
-- [[Tela da Mab]]
+- [[Tela do Mab]]
 
 **Minigames**
 

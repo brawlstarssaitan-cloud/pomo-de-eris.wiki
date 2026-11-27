@@ -1,6 +1,6 @@
 # Tela do Mab (antes de cada minigame)
 
-Antes de todo minigame, o Mab explica três coisas: **como jogar**, **para que serve** o procedimento e **como fazer com segurança**. É aqui que o jogo ensina.
+Antes de todo minigame, o Mab explica três coisas: **como jogar**, **para que serve** o procedimento e **como fazer com segurança**. É aqui que o jogo apresenta cada serviço da clínica.
 
 ## Como o minigame espera o jogador ler a explicação?
 

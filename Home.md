@@ -1,12 +1,12 @@
 # Pomo de Éris — Wiki
 
-**Pomo de Éris** é um jogo educativo em Unity: o jogador atende a cliente **Lana** numa clínica estética e faz 6 procedimentos. Cada procedimento é um minigame, e antes de cada um o instrutor **Mab** explica como ele é feito, para que serve e os cuidados de segurança.
+**Pomo de Éris** é um jogo promocional em Unity, feito para divulgar os serviços de uma clínica estética: o jogador atende a cliente **Lana** numa clínica estética e faz 6 procedimentos. Cada procedimento é um minigame, e antes de cada um o instrutor **Mab** explica como ele é feito, para que serve e os cuidados de segurança.
 
 ![Clínica](https://github.com/brawlstarssaitan-cloud/pomo-de-eris/raw/main/Prints/Hidro%201.png)
 
 ## Por que gamificação
 
-O jogador aprende o procedimento lendo a explicação do Mab e logo depois pratica. A lista de tarefas, a barra de aprovação e a regra de fazer cada procedimento uma vez só dão objetivo e consequência, como num atendimento de verdade.
+Em vez de só ler uma lista de serviços, o jogador conhece cada procedimento da clínica fazendo ele num minigame, depois de ver a explicação do Mab. A lista de tarefas, a barra de aprovação e a regra de fazer cada procedimento uma vez só dão objetivo e consequência, como num atendimento de verdade.
 
 ## O caminho do jogador
 

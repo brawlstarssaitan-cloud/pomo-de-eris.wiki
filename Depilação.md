@@ -75,4 +75,4 @@ StartCoroutine(ArrancarTira(tiraAtual));                 // acertou: o pano sai 
 
 A cada tira a zona verde fica menor e muda de lugar.
 
-**Por que assim:** a etapa de puxar é a que mais ensina (puxar na hora errada dói), então é a única que tira pontos. As etapas ficam na mesma cena (um `enum Etapa` com `switch`) porque a pele e os pelos precisam continuar iguais de uma etapa para a outra.
+**Por que assim:** a etapa de puxar é a mais importante (puxar na hora errada dói), então é a única que tira pontos. As etapas ficam na mesma cena (um `enum Etapa` com `switch`) porque a pele e os pelos precisam continuar iguais de uma etapa para a outra.

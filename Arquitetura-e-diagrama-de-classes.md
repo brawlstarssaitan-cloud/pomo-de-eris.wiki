@@ -6,7 +6,7 @@ Os 6 minigames herdam de `MinigameBase` e, quando terminam, escrevem o resultado
 
 E, abaixo, está o diagrama de classes, que aborda a maior parte das classes presentes no jogo.
 
-<img width="800" height="500" alt="DiagramaClasseMobile" src="https://github.com/user-attachments/assets/4c3cb152-0995-4537-868f-824674d41ca7" />
+<img width="800" height="600" alt="DiagramaClasseV2" src="https://github.com/user-attachments/assets/7419ab90-74ef-4703-8b2f-2b54f0acf4ce" />
 
 
 ## As duas ideias que organizam o código

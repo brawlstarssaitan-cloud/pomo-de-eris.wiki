@@ -1,8 +1,13 @@
 # Arquitetura e diagrama de classes
 
-Os 6 minigames herdam de `MinigameBase` e, quando terminam, escrevem o resultado nas classes `static` (`Procedimentos` e `AprovacaoCliente`). A clínica lê essas classes para riscar a lista, mexer na barra e fazer a Lana comentar. A manicure e a micropigmentação pintam numa tela que herda de `TelaDePintura`.
+Os 6 minigames herdam de `MinigameBase` e, quando terminam, escrevem o resultado nas classes `static` (`Procedimentos` e `AprovacaoCliente`). A clínica lê essas classes para riscar a lista, mexer na barra e fazer a Lana comentar. A manicure e a micropigmentação pintam numa tela que herda de `TelaDePintura`. Abaixo está uma imagem que entrega um panorama geral das mecânicas implementadas no jogo.
 
 ![Diagrama de classes](https://github.com/brawlstarssaitan-cloud/pomo-de-eris/raw/main/Prints/Diagrama%20de%20classes.png)
+
+E, abaixo, está o diagrama de classes, que aborda a maior parte das classes presentes no jogo.
+
+<img width="800" height="400" alt="DiagramaClasseMobile" src="https://github.com/user-attachments/assets/4c3cb152-0995-4537-868f-824674d41ca7" />
+
 
 ## As duas ideias que organizam o código
 
